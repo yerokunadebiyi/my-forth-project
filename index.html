@@ -1,0 +1,448 @@
+cat > /mnt/user-data/outputs/alex-styles-portfolio/index.html << 'HTMLEOF'
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Styles — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo">Alex Styles</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Services</a></li>
+      <li><a href="#copilot">Process</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="hero-eyebrow">Available for projects</div>
+      <h1>Crafting digital<br><em>experiences</em> that<br>matter.</h1>
+      <p class="hero-desc">I'm Alex Styles — a front-end developer and designer who turns ideas into clean, purposeful interfaces.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">View My Work →</a>
+        <a href="#contact" class="btn-secondary">Get in Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-num">3+</div>
+          <div class="hero-stat-label">Years experience</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">20+</div>
+          <div class="hero-stat-label">Projects delivered</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">12+</div>
+          <div class="hero-stat-label">Happy clients</div>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <div class="hero-scroll-line"></div>
+        Scroll to explore
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="about-grid">
+        <div class="about-img-wrap reveal">
+          <div class="about-img-placeholder">
+            <div class="about-initials">AS</div>
+          </div>
+          <div class="about-badge">🎓 B.Sc. Computer Science <span>· 2022</span></div>
+        </div>
+        <div class="about-text reveal" style="transition-delay:0.1s">
+          <div class="section-tag">About me</div>
+          <h2 class="section-heading">Building the web, one pixel at a time.</h2>
+          <p>Hi, I'm Alex. I specialise in front-end development with a keen eye for clean design and accessible interfaces. I believe great software is both functional and beautiful.</p>
+          <p>When I'm not writing code, you'll find me exploring new design trends, contributing to open-source projects, or reading about human-computer interaction.</p>
+          <div class="skills-list">
+            <span class="skill-pill" data-tooltip="HyperText Markup Language">HTML5</span>
+            <span class="skill-pill" data-tooltip="Cascading Style Sheets">CSS3</span>
+            <span class="skill-pill" data-tooltip="Core scripting language">JavaScript</span>
+            <span class="skill-pill" data-tooltip="UI component library">React</span>
+            <span class="skill-pill" data-tooltip="Utility-first CSS framework">Tailwind</span>
+            <span class="skill-pill" data-tooltip="Version control & hosting">Git / GitHub</span>
+            <span class="skill-pill" data-tooltip="UI/UX prototyping tool">Figma</span>
+            <span class="skill-pill" data-tooltip="AI coding assistant">GitHub Copilot</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-inner">
+      <div class="section-tag reveal">Selected work</div>
+      <h2 class="section-heading reveal">Projects I'm proud of.</h2>
+      <p class="section-sub reveal">Click any card to learn more about the process behind each project.</p>
+      <div class="projects-grid">
+
+        <div class="project-card reveal" onclick="openModal('modal1')">
+          <div class="project-thumb">
+            <div class="project-thumb-bg c1">
+              <div class="project-thumb-icon">🛍️</div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tag">E-commerce</div>
+            <div class="project-title">StyleShop Redesign</div>
+            <p class="project-desc">A full UI overhaul for an online clothing store, focused on improving conversion rates and accessibility.</p>
+          </div>
+          <div class="project-footer">
+            <div class="project-tech">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">CSS Modules</span>
+              <span class="tech-tag">Figma</span>
+            </div>
+            <span class="project-link">Details →</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal" style="transition-delay:0.1s" onclick="openModal('modal2')">
+          <div class="project-thumb">
+            <div class="project-thumb-bg c2">
+              <div class="project-thumb-icon">📊</div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tag">Dashboard</div>
+            <div class="project-title">Analytics Hub</div>
+            <p class="project-desc">A data-rich analytics dashboard with real-time charts, filters, and an exportable report system.</p>
+          </div>
+          <div class="project-footer">
+            <div class="project-tech">
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Chart.js</span>
+              <span class="tech-tag">REST API</span>
+            </div>
+            <span class="project-link">Details →</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal" style="transition-delay:0.2s" onclick="openModal('modal3')">
+          <div class="project-thumb">
+            <div class="project-thumb-bg c3">
+              <div class="project-thumb-icon">📰</div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tag">Blog Platform</div>
+            <div class="project-title">Inkwell — Writer's Blog</div>
+            <p class="project-desc">A minimal editorial platform with dark mode, reading progress tracking, and responsive typography.</p>
+          </div>
+          <div class="project-footer">
+            <div class="project-tech">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">Vanilla JS</span>
+            </div>
+            <span class="project-link">Details →</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MODALS -->
+  <div class="modal-overlay" id="modal1" role="dialog" aria-modal="true" onclick="closeModal(event,'modal1')">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModalBtn('modal1')" aria-label="Close">✕</button>
+      <div class="modal-tag">E-commerce</div>
+      <div class="modal-title">StyleShop Redesign</div>
+      <div class="modal-body">
+        <p>StyleShop came to me with an outdated interface that was losing customers at checkout. I redesigned the full shopping flow from the product listing through to payment confirmation.</p>
+        <p>The project involved deep research into user journeys, A/B testing prototypes in Figma, and building the final UI in React with accessible components throughout.</p>
+        <div class="modal-highlights">
+          <h4>Key outcomes</h4>
+          <ul>
+            <li>Reduced cart abandonment by 18%</li>
+            <li>Improved mobile conversion rate by 24%</li>
+            <li>WCAG 2.1 AA accessibility compliance</li>
+            <li>Sub-2s page load across all pages</li>
+          </ul>
+        </div>
+        <p>GitHub Copilot helped accelerate component scaffolding and suggest accessible ARIA patterns during development.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal2" role="dialog" aria-modal="true" onclick="closeModal(event,'modal2')">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModalBtn('modal2')" aria-label="Close">✕</button>
+      <div class="modal-tag">Dashboard</div>
+      <div class="modal-title">Analytics Hub</div>
+      <div class="modal-body">
+        <p>Analytics Hub is a business intelligence dashboard I built for a logistics company that needed a unified view of their KPIs, shipment data, and revenue trends.</p>
+        <p>The interface features live-updating charts, date-range filtering, and an automated report export — all built with vanilla JavaScript and Chart.js against a REST API backend.</p>
+        <div class="modal-highlights">
+          <h4>Key features</h4>
+          <ul>
+            <li>Real-time data polling every 30 seconds</li>
+            <li>12 chart types with drill-down capability</li>
+            <li>CSV &amp; PDF report export</li>
+            <li>Role-based access control</li>
+          </ul>
+        </div>
+        <p>Copilot was particularly useful for generating repetitive charting boilerplate and suggesting API error-handling patterns.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal3" role="dialog" aria-modal="true" onclick="closeModal(event,'modal3')">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModalBtn('modal3')" aria-label="Close">✕</button>
+      <div class="modal-tag">Blog Platform</div>
+      <div class="modal-title">Inkwell — Writer's Blog</div>
+      <div class="modal-body">
+        <p>Inkwell is a personal project — a clean, distraction-free writing platform I built to sharpen my CSS and typography skills. The design philosophy is "less is more."</p>
+        <p>Features include auto dark mode, a reading progress bar, estimated reading time, smooth scroll, and a fully responsive layout that holds up at every breakpoint.</p>
+        <div class="modal-highlights">
+          <h4>Technical highlights</h4>
+          <ul>
+            <li>CSS custom properties for theme switching</li>
+            <li>Reading progress indicator in pure JS</li>
+            <li>Fluid typography with clamp()</li>
+            <li>Zero dependencies — no frameworks</li>
+          </ul>
+        </div>
+        <p>GitHub Copilot suggested the reading-time algorithm and helped refine the CSS media queries for responsive breakpoints.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES / SKILLS -->
+  <section id="skills">
+    <div class="section-inner">
+      <div class="section-tag reveal">What I do</div>
+      <h2 class="section-heading reveal">Services &amp; expertise.</h2>
+      <p class="section-sub reveal">From design systems to full builds — here's how I can help.</p>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">🎨</div>
+          <h3>UI / UX Design</h3>
+          <p>Wireframes, prototypes, and polished mockups in Figma. User research, flows, and design systems built to scale.</p>
+        </div>
+        <div class="service-card reveal" style="transition-delay:0.08s">
+          <div class="service-icon">⚙️</div>
+          <h3>Front-End Development</h3>
+          <p>Pixel-perfect, responsive HTML/CSS/JavaScript. React components, animations, and performance-tuned builds.</p>
+        </div>
+        <div class="service-card reveal" style="transition-delay:0.16s">
+          <div class="service-icon">📱</div>
+          <h3>Responsive Design</h3>
+          <p>Every project is built mobile-first. Fluid layouts, adaptive typography, and tested across real devices.</p>
+        </div>
+        <div class="service-card reveal" style="transition-delay:0.24s">
+          <div class="service-icon">♿</div>
+          <h3>Accessibility</h3>
+          <p>Semantic HTML, ARIA roles, keyboard navigation, and colour contrast that meets WCAG 2.1 AA standards.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COPILOT PROCESS SUMMARY -->
+  <section id="copilot">
+    <div class="section-inner">
+      <div class="copilot-header reveal">
+        <div class="section-tag" style="margin-bottom:0">Development process</div>
+        <div class="copilot-badge">✦ GitHub Copilot assisted</div>
+      </div>
+      <h2 class="section-heading reveal">How Copilot shaped<br>this portfolio.</h2>
+      <p class="section-sub reveal">A brief summary of how AI assistance was used at each stage of building this site.</p>
+      <div class="copilot-steps">
+        <div class="copilot-step reveal">
+          <div class="copilot-step-num">01</div>
+          <h4>CSS Styling &amp; Foundation</h4>
+          <p>Copilot accelerated the foundational CSS — suggesting custom property architectures, reset strategies, and typography scale systems. It helped generate the base layout grid and spacing tokens faster than writing from scratch.</p>
+        </div>
+        <div class="copilot-step reveal" style="transition-delay:0.08s">
+          <div class="copilot-step-num">02</div>
+          <h4>Responsive Design</h4>
+          <p>When implementing breakpoints, Copilot suggested media query patterns and fluid <code>clamp()</code> expressions for typography and spacing. It recommended a mobile-first approach and flagged places where layouts would break on narrow viewports.</p>
+        </div>
+        <div class="copilot-step reveal" style="transition-delay:0.16s">
+          <div class="copilot-step-num">03</div>
+          <h4>Interactive UI / UX Features</h4>
+          <p>Copilot helped generate the modal open/close logic, tooltip CSS patterns, scroll-triggered reveal animations using IntersectionObserver, and the sticky navbar scroll handler — saving significant trial-and-error time.</p>
+        </div>
+        <div class="copilot-step reveal" style="transition-delay:0.24s">
+          <div class="copilot-step-num">04</div>
+          <h4>Visual Polish &amp; Professionalism</h4>
+          <p>For refinements like hover micro-interactions, transition timing curves, button focus states, and consistent border-radius application, Copilot provided suggestions that elevated the overall visual quality and consistency across components.</p>
+        </div>
+        <div class="copilot-step reveal" style="transition-delay:0.32s">
+          <div class="copilot-step-num">05</div>
+          <h4>Accessibility &amp; Best Practices</h4>
+          <p>Copilot proactively suggested ARIA labels, semantic HTML roles, and keyboard-accessible patterns for the modal dialogs and navigation — ensuring the site meets baseline WCAG guidelines without requiring separate audits.</p>
+        </div>
+        <div class="copilot-step reveal" style="transition-delay:0.40s">
+          <div class="copilot-step-num">06</div>
+          <h4>Form Handling &amp; Validation</h4>
+          <p>The contact form validation, success state display, and input focus management were all drafted with Copilot's assistance, reducing boilerplate and catching edge cases like empty submission prevention.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-inner">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="section-tag">Get in touch</div>
+          <h2 class="section-heading">Let's work<br>together.</h2>
+          <p>Have a project in mind? I'd love to hear about it. Drop me a message or reach out through any of the channels below.</p>
+          <div class="contact-links">
+            <a href="mailto:alex@alexstyles.dev" class="contact-link">
+              <span class="contact-link-icon">✉️</span>
+              alex@alexstyles.dev
+            </a>
+            <a href="https://github.com/alexstyles" target="_blank" rel="noopener" class="contact-link">
+              <span class="contact-link-icon">🐙</span>
+              github.com/alexstyles
+            </a>
+            <a href="https://linkedin.com/in/alexstyles" target="_blank" rel="noopener" class="contact-link">
+              <span class="contact-link-icon">💼</span>
+              linkedin.com/in/alexstyles
+            </a>
+          </div>
+        </div>
+        <div class="reveal" style="transition-delay:0.1s">
+          <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First name</label>
+                <input type="text" id="fname" name="fname" placeholder="Jane" required />
+              </div>
+              <div class="form-group">
+                <label for="lname">Last name</label>
+                <input type="text" id="lname" name="lname" placeholder="Doe" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project enquiry" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="form-submit">Send Message →</button>
+            <div class="form-success" id="formSuccess">
+               Thanks! I'll get back to you within 24 hours.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="foot-logo">Alex Styles</div>
+    <div class="foot-links">
+      <a href="#home">Home</a>
+      <a href="#projects">Work</a>
+      <a href="#contact">Contact</a>
+      <a href="https://github.com/alexstyles" target="_blank">GitHub</a>
+    </div>
+    <div class="foot-copy">© 2025 Alex Styles. All rights reserved.</div>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    /* ---- Navbar scroll ---- */
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 20);
+    });
+
+    /* ---- Hamburger ---- */
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+
+    /* ---- Scroll reveal ---- */
+    const revealEls = document.querySelectorAll('.reveal');
+    const observer  = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => observer.observe(el));
+
+    /* ---- Modals ---- */
+    function openModal(id) {
+      document.getElementById(id).classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeModalBtn(id) {
+      document.getElementById(id).classList.remove('active');
+      document.body.style.overflow = '';
+    }
+    function closeModal(e, id) {
+      if (e.target === document.getElementById(id)) closeModalBtn(id);
+    }
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        document.querySelectorAll('.modal-overlay.active').forEach(m => {
+          m.classList.remove('active');
+          document.body.style.overflow = '';
+        });
+      }
+    });
+
+    /* ---- Contact form ---- */
+    function handleSubmit(e) {
+      e.preventDefault();
+      const btn = e.target.querySelector('.form-submit');
+      btn.textContent = 'Sending…';
+      btn.disabled = true;
+      setTimeout(() => {
+        document.getElementById('formSuccess').style.display = 'block';
+        e.target.reset();
+        btn.textContent = 'Send Message →';
+        btn.disabled = false;
+      }, 1200);
+    }
+  </script>
+
+</body>
+</html>
+HTMLEOF
+Output
+
+
+
+
+
+
+
